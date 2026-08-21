@@ -4,7 +4,7 @@ export default function AuthHeader() {
   return (
     <>
       <header className="bg-transparent border-b border-b-[#353535]!">
-        <div className="container mx-auto flex justify-between items-center">
+        <div className="container mx-auto px-3 flex justify-between items-center">
           <div className="logo">
             <Link
               to="/"

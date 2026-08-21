@@ -11,6 +11,7 @@ export default function AuthenticationProvider({
 }) {
   const [userData, setUserData] = useState<User | null>(null);
   const [loading, setLoading] = useState(true);
+  // const [error, setError] = useState(null);
   const handleUserDataChange = (newUser: User | null): void => {
     setUserData(newUser);
   };

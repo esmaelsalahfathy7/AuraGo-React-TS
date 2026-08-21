@@ -4,7 +4,6 @@ import tour1 from "../Assets/tours-sec-1.png";
 import tour2 from "../Assets/tours-sec-2.png";
 import tour3 from "../Assets/tours-sec-3.png";
 import tour4 from "../Assets/tours-sec-4.png";
-import Loader from "../Components/Loader";
 
 export default function ToursProvider({
   children,
@@ -88,12 +87,11 @@ export default function ToursProvider({
       clearTimeout(timer);
     };
   }, []);
-  if (loading) {
-    return <Loader />;
-  }
+
   return (
     <ToursContext.Provider
       value={{
+        loading: loading,
         filter: filter,
         filteredData: filteredData,
         onChangeFilter: handleFilterData,

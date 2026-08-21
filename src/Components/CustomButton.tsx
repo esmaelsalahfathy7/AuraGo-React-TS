@@ -7,6 +7,7 @@ type ButtonProps = {
   as?: "button" | "a";
   href?: string;
   styleTailwind?: string;
+  handleClick?: () => void;
 };
 
 export default function CustomButton({
@@ -15,6 +16,7 @@ export default function CustomButton({
   as = "button",
   href = "",
   styleTailwind = "",
+  handleClick,
 }: ButtonProps) {
   const basicStyle = `border-none  rounded-xl px-4 py-3 cursor-pointer duration-300 tracking-[1.5px] uppercase flex items-center justify-center gap-2`;
   const variants = {
@@ -33,7 +35,9 @@ export default function CustomButton({
   } else {
     return (
       <>
-        <button className={className}>{children}</button>
+        <button className={className} onClick={handleClick}>
+          {children}
+        </button>
       </>
     );
   }

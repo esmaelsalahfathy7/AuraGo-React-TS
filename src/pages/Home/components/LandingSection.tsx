@@ -11,7 +11,7 @@ export default function LandingSection() {
       <div
         className={`${landingBeforeElement} landing max-w-full h-screen relative flex items-center text-white pt-[80px] bg-cover bg-center bg-[url(./Assets/landing.jpg)]`}
       >
-        <div className="container mx-auto">
+        <div className="container px-3 mx-auto">
           <div className="content relative z-1 max-w-[600px] flex flex-col gap-5">
             <GlowDot>Now Boarding: 2026 Expeditions</GlowDot>
             <h1 className="text-6xl md:text-[100px] leading-[1] m-0">

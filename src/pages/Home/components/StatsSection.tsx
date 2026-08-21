@@ -2,7 +2,7 @@ export default function StatsSection() {
   return (
     <>
       <section className="stats  py-[60px] ">
-        <div className="container mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 text-center">
+        <div className="container px-3 mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 text-center">
           <Stat first={true} head={"500+"} title={"Destinations"} />
           <Stat head={"120k"} title={"Travelers"} />
           <Stat head={"4.9/5"} title={"Avg Rating"} />

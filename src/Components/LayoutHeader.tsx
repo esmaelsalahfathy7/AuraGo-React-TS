@@ -17,7 +17,7 @@ export default function LayoutHeader() {
 
   return (
     <header className="layout__header border-b-1 border-[#522301] backdrop-blur-xs fixed z-1050 w-full top-0 bg-[#0000003d] ">
-      <div className="container mx-auto min-h-[78px] flex items-center justify-between relative">
+      <div className="container mx-auto px-3 min-h-[78px] flex items-center justify-between relative">
         <div className="logo  text-2xl font-[600] text-white">AuraGo</div>
         <nav className="flex items-center">
           <ul className="hidden md:flex items-center">

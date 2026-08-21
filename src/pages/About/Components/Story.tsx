@@ -5,7 +5,7 @@ export default function Story() {
   return (
     <>
       <section className="story pt-[150px]! bg-[#0e0e0e] pb-[50px] relative overflow-hidden">
-        <div className="container mx-auto">
+        <div className="container mx-auto px-3">
           <LightShadow customStyle="bg-secondary left-[30%] bottom-0" />
           <LightShadow customStyle="bg-[#432511] right-0 top-[40%]" />
           <div className="info flex flex-col gap-5 max-w-[650px]">

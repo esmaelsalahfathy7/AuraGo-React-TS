@@ -10,7 +10,6 @@ import dest7 from "../Assets/destination7.png";
 import dest8 from "../Assets/destination8.png";
 import { useMemo, useState } from "react";
 import type { DestinationCardData } from "../utilties/interfaces";
-import Loader from "../Components/Loader";
 
 export default function DestinationsProvider({
   children,
@@ -135,13 +134,10 @@ export default function DestinationsProvider({
     };
   }, []);
 
-  if (loading) {
-    return <Loader />;
-  }
-
   return (
     <DestinationsContext.Provider
       value={{
+        loading: loading,
         filter: filter,
         filterdData: filterdData,
         onChangeFilter: handleFilterChoice,

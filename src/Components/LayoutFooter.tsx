@@ -4,7 +4,7 @@ export default function LayoutFooter() {
   return (
     <>
       <footer className="bg-main-light py-6 border-2 border-[#2b2b2b]">
-        <div className="container mx-auto">
+        <div className="container mx-auto px-3">
           <div className="content gap-4 py-9 border-b-1 border-text grid grid-cols-1 md:grid-cols-4">
             <FooterAbout />
             <QuickLinks />

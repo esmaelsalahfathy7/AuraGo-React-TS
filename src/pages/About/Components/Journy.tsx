@@ -2,7 +2,7 @@ export default function Journy() {
   return (
     <>
       <section className="journy bg-[#0e0e0e] py-[100px]! px-0!">
-        <div className="container mx-auto flex flex-col text-center gap-[50px] text-white ">
+        <div className="container mx-auto px-3 flex flex-col text-center gap-[50px] text-white ">
           <div className="head">
             <h2 className="text-5xl m-0">Our Journey</h2>
             <p className="text-sm text-[#a8a8a8]">

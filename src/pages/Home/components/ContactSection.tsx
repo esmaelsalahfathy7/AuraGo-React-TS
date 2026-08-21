@@ -5,7 +5,7 @@ export default function ContactSection() {
   return (
     <>
       <section id="contact" className="contact py-[60px] ">
-        <div className="container mx-auto">
+        <div className="container px-3 mx-auto">
           <div className="relative z-0 px-4 py-4 md:py-12 text-center text-white rounded-3xl overflow-hidden">
             <img
               src={join}

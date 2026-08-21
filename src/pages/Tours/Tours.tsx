@@ -8,7 +8,7 @@ export default function Tours() {
   return (
     <ToursProvider>
       <main className="tours my-[120px]!">
-        <div className="container mx-auto flex flex-col gap-10">
+        <div className="container px-3 mx-auto flex flex-col gap-10">
           <div className="head flex flex-col gap-4">
             <GlowDot>Live Updates</GlowDot>
             <h1 className="text-white text-6xl m-0 text-main">

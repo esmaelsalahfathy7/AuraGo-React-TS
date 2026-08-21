@@ -4,7 +4,7 @@ export default function Mission() {
   return (
     <>
       <section className="mission py-[100px]! px-0">
-        <div className="container mx-auto">
+        <div className="container px-3 mx-auto">
           <h1 className="head m-0 absolute text-[90px] md:text-[150px] text-[#8d8d8d1c] max-w-full">
             Mission
           </h1>

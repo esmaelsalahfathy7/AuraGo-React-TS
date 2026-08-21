@@ -4,7 +4,7 @@ export default function AuthFooter() {
   return (
     <>
       <footer className="light-bg border-t-1 border-[#353535]">
-        <div className="container mx-auto">
+        <div className="container mx-auto px-3">
           <div className="copyright text-text style-2 flex flex-col md:flex-row md:justify-between items-center gap-4 text-center py-[30px]">
             <Link
               className="home font-bold text-3xl duration-300 hover:text-secondary"

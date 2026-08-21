@@ -19,7 +19,7 @@ export default function Destinations() {
   return (
     <DestinationsProvider>
       <main className="destinations my-[120px]!">
-        <div className="container mx-auto">
+        <div className="container px-3 mx-auto">
           <DestinationsHead />
 
           <DestinationFilter />

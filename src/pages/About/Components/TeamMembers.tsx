@@ -38,7 +38,7 @@ export default function TeamMembers() {
   return (
     <>
       <section className="team py-[100px]! px-0">
-        <div className="container mx-auto">
+        <div className="container mx-auto px-3">
           <div className="head flex flex-col md:flex-row justify-between items-end">
             <div>
               <span className="text-[green] font-bold uppercase mb-4 block">

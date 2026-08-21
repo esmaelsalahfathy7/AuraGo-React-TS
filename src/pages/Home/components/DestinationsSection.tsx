@@ -41,7 +41,7 @@ export default function DestinationsSection() {
         id="destinations"
         className="destinations  bg-main-light py-[60px]"
       >
-        <div className="container mx-auto">
+        <div className="container px-3 mx-auto">
           <SpecialHeading
             heading="Top Destinations"
             description="Curated Collections"

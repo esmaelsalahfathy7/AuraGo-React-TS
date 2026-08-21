@@ -6,7 +6,6 @@ import blog1 from "../Assets/blogs-sec-1.png";
 import blog2 from "../Assets/blogs-sec-2.png";
 import blog3 from "../Assets/blogs-sec-3.png";
 import blog4 from "../Assets/blogs-sec-4.png";
-import Loader from "../Components/Loader";
 
 export default function BlogsContentProvider({
   children,
@@ -86,12 +85,11 @@ export default function BlogsContentProvider({
       clearTimeout(timer);
     };
   }, []);
-  if (loading) {
-    return <Loader />;
-  }
+
   return (
     <BlogsContentContext.Provider
       value={{
+        loading: loading,
         filter: filter,
         filterdData: filterdData,
         onFilterChange: handleFilterChange,

@@ -8,7 +8,7 @@ export default function Blogs() {
   return (
     <BlogsContentProvider>
       <main className="blogs my-[120px]">
-        <div className="container mx-auto flex flex-col gap-7">
+        <div className="container px-3 mx-auto flex flex-col gap-7">
           <BlogsHead />
           <BlogsFilter />
           <BlogsCards />

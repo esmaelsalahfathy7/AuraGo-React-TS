@@ -5,7 +5,7 @@ export default function AboutSection() {
   return (
     <>
       <section id="about" className="about bg-main-light py-[60px] py-[60px]!">
-        <div className="container mx-auto  flex flex-col md:flex-row gap-[50px]">
+        <div className="container px-3 mx-auto  flex flex-col md:flex-row gap-[50px]">
           <div className="image flex-1 overflow-hidden rounded-2xl">
             <img src={tour1} alt="" className="w-full" />
           </div>

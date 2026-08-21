@@ -27,7 +27,7 @@ export default function ToursSection() {
   return (
     <>
       <section id="tours" className="tours py-[60px]">
-        <div className="container mx-auto">
+        <div className="container px-3 mx-auto">
           <SpecialHeading
             heading="Signature Tours"
             description="Guided Adventures"
