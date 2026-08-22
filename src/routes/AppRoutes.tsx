@@ -11,6 +11,7 @@ import Tours from "../pages/Tours/Tours";
 import Blogs from "../pages/Blogs/Blogs";
 import About from "../pages/About/About";
 import Contact from "../pages/Contact/Contact";
+import DestinationsProvider from "../Contexts/DestinationsProvider";
 
 export default function AppRoutes() {
   return (
@@ -24,7 +25,14 @@ export default function AppRoutes() {
         </Route>
         <Route element={<Protectedroutes />}>
           <Route path="/" element={<Home />} />
-          <Route path="destinations" element={<Destinations />} />
+          <Route
+            path="destinations"
+            element={
+              <DestinationsProvider>
+                <Destinations />
+              </DestinationsProvider>
+            }
+          />
           <Route path="tours" element={<Tours />} />
           <Route path="blogs" element={<Blogs />} />
           <Route path="about" element={<About />} />

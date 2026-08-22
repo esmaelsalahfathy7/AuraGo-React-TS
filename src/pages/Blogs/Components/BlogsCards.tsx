@@ -11,7 +11,7 @@ export default function BlogsCards() {
       <div className="content grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
         {loading ? (
           <>
-            {Array(4)
+            {Array(6)
               .fill(null)
               .map((_, index) => (
                 <CardSkeleton key={index} />

@@ -2,12 +2,9 @@ import { useState } from "react";
 import { RotateCw } from "lucide-react";
 import DestinationFilter from "./Components/DestinationFilter";
 import DestiantionsCards from "./Components/DestiantionsCards";
-import DestinationsProvider from "../../Contexts/DestinationsProvider";
 import DestinationsHead from "./Components/DestinationsHead";
-// import { useDestinationsData } from "../../hooks/useDestinationsData";
 
 export default function Destinations() {
-  // const {filterdData } = useDestinationsData()
   const [isLoadingMore, setIsLoadingMore] = useState(false);
   const handleLoadMore = () => {
     setIsLoadingMore(true);
@@ -17,7 +14,7 @@ export default function Destinations() {
   };
 
   return (
-    <DestinationsProvider>
+    <>
       <main className="destinations my-[120px]!">
         <div className="container px-3 mx-auto">
           <DestinationsHead />
@@ -25,7 +22,7 @@ export default function Destinations() {
           <DestinationFilter />
 
           <div className="content">
-            <DestiantionsCards />
+            <DestiantionsCards  />
 
             <button
               className={`border-1 border-[#522301] ${isLoadingMore ? "bg-[#cc55000d]! border-main!" : ""} hover:bg-[#cc55000d]! hover:border-main! text-center my-7 mx-auto w-fit  text-white rounded-3xl  py-5! px-8! text-lg cursor-pointer duration-300 flex items-center gap-2`}
@@ -40,6 +37,6 @@ export default function Destinations() {
           </div>
         </div>
       </main>
-    </DestinationsProvider>
+    </>
   );
 }

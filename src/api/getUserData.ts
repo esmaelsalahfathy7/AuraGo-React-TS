@@ -13,13 +13,8 @@ export default async function getUserData(): Promise<User | null> {
       });
       return data;
     } else {
-      const data = new Promise<User>((resolve) => {
-        resolve({
-          id: 0,
-          fullName: "Esmael Salah",
-          email: "ismaelsalah5666@gmail.com",
-          password: "123",
-        });
+      const data = new Promise<User | null>((resolve) => {
+        resolve(null);
       });
       return data;
     }
