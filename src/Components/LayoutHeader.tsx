@@ -13,6 +13,16 @@ export default function LayoutHeader() {
     { id: 5, pageNavigation: "/contact", title: "Contact" },
   ];
   const { pathname } = useLocation();
+  let active: string = "/";
+  if (pathname !== "/") {
+    const indexofLastCharacter = pathname.indexOf("/", 1);
+    if (indexofLastCharacter === -1) {
+      active = pathname;
+    } else {
+      active = pathname.slice(0, indexofLastCharacter);
+    }
+  }
+
   const { user } = useAuthData();
 
   return (
@@ -27,7 +37,7 @@ export default function LayoutHeader() {
                   <Link
                     data-page={link.pageNavigation}
                     to={link.pageNavigation}
-                    className={`${pathname === link.pageNavigation ? "text-main!" : "text-white hover:text-main"} py-4 px-3 duration-300  `}
+                    className={`${active === link.pageNavigation ? "text-main!" : "text-white hover:text-main"} py-4 px-3 duration-300  `}
                   >
                     {link.title}
                   </Link>

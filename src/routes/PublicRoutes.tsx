@@ -11,7 +11,7 @@ export default function PublicRoutes() {
   // }
   return (
     <>
-      <div className="account__layout bg-[#0a0f14] min-h-screen flex justify-between flex-col">
+      <div className=" bg-[#0a0f14] min-h-screen flex justify-between flex-col">
         <AuthHeader />
         <main className="form-content px-3 py-[120px] flex flex-col gap-[30px] justify-center flex-1 ">
           <LightShadow customStyle="bg-[#022a51] top-[50%] blur-[140px]! left-0 translateY-[-50%]" />

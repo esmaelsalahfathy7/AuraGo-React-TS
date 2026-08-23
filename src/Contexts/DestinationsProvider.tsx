@@ -10,12 +10,9 @@ import dest7 from "../Assets/destination7.png";
 import dest8 from "../Assets/destination8.png";
 import { useMemo, useState } from "react";
 import type { DestinationCardData } from "../utilties/interfaces";
+import { Outlet } from "react-router";
 
-export default function DestinationsProvider({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function DestinationsProvider() {
   const destinationCards = [
     {
       id: 0,
@@ -144,7 +141,7 @@ export default function DestinationsProvider({
         onCardChange: handleCardChange,
       }}
     >
-      {children}
+      <Outlet />
     </DestinationsContext.Provider>
   );
 }

@@ -43,7 +43,12 @@ export default function DestinationCard({
           </h3>
           <p className="text-sm mt-2 text-text">{cardData.description}</p>
         </div>
-        <CustomButton variant="green" styleTailwind="p-4! scale-[1.04]!">
+        <CustomButton
+          as="a"
+          href={`/destinations/${cardData.id}`}
+          variant="green"
+          styleTailwind="p-4! scale-[1.04]!"
+        >
           Explore <ArrowRight />
         </CustomButton>
       </div>
