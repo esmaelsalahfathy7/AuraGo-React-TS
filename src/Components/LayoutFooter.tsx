@@ -3,7 +3,7 @@ import { Link } from "react-router";
 export default function LayoutFooter() {
   return (
     <>
-      <footer className="bg-main-light py-6 border-2 border-[#2b2b2b]">
+      <footer className="border-t-2 border-[#4a2109] shadow-[0_0_10px_2px_#4a2109]">
         <div className="container mx-auto px-3">
           <div className="content gap-4 py-9 border-b-1 border-text grid grid-cols-1 md:grid-cols-4">
             <FooterAbout />
@@ -34,7 +34,7 @@ function QuickLinks() {
   const linksList = [
     { id: 0, navigation: "/destinations", title: "Find a Trip" },
     { id: 1, navigation: "/tours", title: "Our Tours" },
-    { id: 2, navigation: "/blogs", title: "Travel Blog" },
+    // { id: 2, navigation: "/blogs", title: "Travel Blog" },
     { id: 3, navigation: "/contact", title: "Support" },
   ];
   return (

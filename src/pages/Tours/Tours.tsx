@@ -1,12 +1,11 @@
 import GlowDot from "../../Components/GlowDot";
-import ToursProvider from "../../Contexts/ToursProvider";
 import Pagination from "./Components/Pagination";
 import ToursCards from "./Components/ToursCards";
 import ToursFilter from "./Components/ToursFilter";
 
 export default function Tours() {
   return (
-    <ToursProvider>
+    <>
       <main className="tours my-[120px]!">
         <div className="container px-3 mx-auto flex flex-col gap-10">
           <div className="head flex flex-col gap-4">
@@ -26,6 +25,6 @@ export default function Tours() {
           <Pagination />
         </div>
       </main>
-    </ToursProvider>
+    </>
   );
 }

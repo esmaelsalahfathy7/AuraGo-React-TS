@@ -30,7 +30,7 @@ export default function ActivitiesSection() {
   ];
   return (
     <>
-      <section className="activities py-[60px] ">
+      <section className="bg-main-light py-[60px] ">
         <div className="container px-3 mx-auto">
           <h1 className="text-ecnter text-3xl md:text-5xl font-bold text-white my-9 text-center">
             Choose You Vibe

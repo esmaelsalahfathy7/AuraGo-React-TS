@@ -2,7 +2,7 @@ import LandingSection from "./components/LandingSection";
 import StatsSection from "./components/StatsSection";
 import DestinationsSection from "./components/DestinationsSection";
 import ToursSection from "./components/ToursSection";
-import BlogsSection from "./components/BlogsSection";
+// import BlogsSection from "./components/BlogsSection";
 import ActivitiesSection from "./components/ActivitiesSection";
 import AboutSection from "./components/AboutSection";
 import ContactSection from "./components/ContactSection";
@@ -15,7 +15,7 @@ export default function Home() {
       <StatsSection />
       <DestinationsSection />
       <ToursSection />
-      <BlogsSection />
+      {/* <BlogsSection /> */}
       <ActivitiesSection />
       <AboutSection />
       <ContactSection />

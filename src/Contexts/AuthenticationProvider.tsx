@@ -35,6 +35,7 @@ export default function AuthenticationProvider({
   if (loading) {
     return <Loader />;
   }
+
   return (
     <AuthenticationContext.Provider
       value={{

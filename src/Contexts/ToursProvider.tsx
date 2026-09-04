@@ -4,12 +4,9 @@ import tour1 from "../Assets/tours-sec-1.png";
 import tour2 from "../Assets/tours-sec-2.png";
 import tour3 from "../Assets/tours-sec-3.png";
 import tour4 from "../Assets/tours-sec-4.png";
+import { Outlet } from "react-router";
 
-export default function ToursProvider({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function ToursProvider() {
   const toursData = [
     {
       id: 0,
@@ -97,7 +94,7 @@ export default function ToursProvider({
         onChangeFilter: handleFilterData,
       }}
     >
-      {children}
+      <Outlet />
     </ToursContext.Provider>
   );
 }

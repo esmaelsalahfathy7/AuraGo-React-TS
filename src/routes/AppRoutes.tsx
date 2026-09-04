@@ -8,11 +8,13 @@ import ForgetPassowrd from "../pages/ForgetPassword/ForgetPassword";
 import Home from "../pages/Home/Home";
 import Destinations from "../pages/Destinations/Destinations";
 import Tours from "../pages/Tours/Tours";
-import Blogs from "../pages/Blogs/Blogs";
+// import Blogs from "../pages/Blogs/Blogs";
 import About from "../pages/About/About";
 import Contact from "../pages/Contact/Contact";
 import DestinationsProvider from "../Contexts/DestinationsProvider";
 import DestinationCardDetails from "../pages/Destinations/Components/DestinationCardDetails";
+import TourCardDetails from "../pages/Tours/Components/tourcarddetails/TourCardDetails";
+import ToursProvider from "../Contexts/ToursProvider";
 
 export default function AppRoutes() {
   return (
@@ -33,8 +35,11 @@ export default function AppRoutes() {
               element={<DestinationCardDetails />}
             />
           </Route>
-          <Route path="tours" element={<Tours />} />
-          <Route path="blogs" element={<Blogs />} />
+          <Route element={<ToursProvider />}>
+            <Route path="tours" element={<Tours />} />
+            <Route path="tours/:id" element={<TourCardDetails />} />
+          </Route>
+          {/* <Route path="blogs" element={<Blogs />} /> */}
           <Route path="about" element={<About />} />
           <Route path="contact" element={<Contact />} />
         </Route>

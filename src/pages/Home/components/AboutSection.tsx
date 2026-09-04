@@ -4,7 +4,7 @@ import CustomButton from "../../../Components/CustomButton";
 export default function AboutSection() {
   return (
     <>
-      <section id="about" className="about bg-main-light py-[60px] py-[60px]!">
+      <section id="about" className="py-[60px] py-[60px]!">
         <div className="container px-3 mx-auto  flex flex-col md:flex-row gap-[50px]">
           <div className="image flex-1 overflow-hidden rounded-2xl">
             <img src={tour1} alt="" className="w-full" />

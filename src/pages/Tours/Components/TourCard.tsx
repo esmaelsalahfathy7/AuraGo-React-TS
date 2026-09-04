@@ -39,10 +39,9 @@ export default function TourCard({ cardInfo }: { cardInfo: TourCardData }) {
           </div>
 
           <CustomButton
-            styleTailwind="p-5! text-center! font-bold"
-            variant="green"
+            styleTailwind="p-5! text-center! font-bold text-black! bg-white! hover:bg-[#9f9f9f]! shadow-none!"
             as="a"
-            href="/tours"
+            href={`/tours/${cardInfo.id}`}
           >
             View Details
           </CustomButton>
